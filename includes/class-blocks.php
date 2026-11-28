@@ -230,7 +230,8 @@ final class Sign_Docs_Blocks
         $title = get_the_title($post_id);
         $link_text = isset($attributes['linkText']) ? sanitize_text_field((string) $attributes['linkText']) : '';
         $display_mode = isset($attributes['displayMode']) ? sanitize_key((string) $attributes['displayMode']) : 'link';
-        $display_mode = in_array($display_mode, array('link', 'button', 'card', 'table'), true) ? $display_mode : 'link';
+        $display_mode = in_array($display_mode, array('link', 'button', 'card', 'table', 'compact'), true) ? $display_mode : 'link';
+        $compact = 'compact' === $display_mode;
         $show_meta = ! empty($attributes['showMeta']);
         $open_in_new_tab = ! empty($attributes['openInNewTab']);
         $verification_url = Sign_Docs_Meta::get($post_id, 'verification_url') ?: Sign_Docs_Verification_Page::url($post_id);
@@ -264,6 +265,8 @@ final class Sign_Docs_Blocks
         if ($show_meta) {
             $parts = array_filter(array($status, '' !== $signed_at ? $signed_at : '', 'v' . $version));
             $meta = '<span class="sign-docs-document-link__meta">' . esc_html(implode(' · ', $parts)) . '</span>';
+        } elseif ($compact && ! $is_current_document) {
+            $meta = '<span class="sign-docs-document-link__meta">' . esc_html($status) . '</span>';
         }
 
         $download_file_url = '' !== $stamped_file_url ? $stamped_file_url : $original_file_url;
@@ -283,7 +286,8 @@ final class Sign_Docs_Blocks
             esc_html($label),
             $meta
         );
-        $details = self::details($post_id, $signed_at, $sha256_hash, $signer_name, $signer_position, $is_current_document ? $stamped_file_url : '', $is_current_document ? $original_file_url : '', $verification_url, esc_html__('Signature', 'sign-docs'), false, $is_current_document);
+        $signature = __('Signature', 'sign-docs');
+        $details = self::details($post_id, $signed_at, $sha256_hash, $signer_name, $signer_position, $is_current_document ? $stamped_file_url : '', $is_current_document ? $original_file_url : '', $verification_url, esc_html($signature), false, $is_current_document, $compact ? $signature . ' — ' . $label : '');
         $embed = '';
         if ($is_current_document && $show_embedded_pdf && '' !== $stamped_file_url) {
             $embed = sprintf(
@@ -304,6 +308,22 @@ final class Sign_Docs_Blocks
                 '<span class="sign-docs-document-link__anchor">%s</span>',
                 $title_content
             );
+
+        if ($compact) {
+            $signature_details = $show_signature_button && 'unsigned' !== $document_status ? $details : '';
+            $verify = ! $is_current_document && '' === $signature_details
+                ? sprintf(' <a href="%s"%s>%s</a>', esc_url($verification_url), $target, esc_html__('Verify', 'sign-docs'))
+                : '';
+
+            return sprintf(
+                '<div %s><div class="sign-docs-document-link__compact-title%s">%s%s</div>%s</div>',
+                $wrapper_attributes,
+                '' !== $signature_details ? ' sign-docs-document-link__compact-title--with-signature' : '',
+                $title_link,
+                $verify,
+                $signature_details
+            );
+        }
 
         $buttons = '';
         if ('table' === $display_mode) {
@@ -332,12 +352,18 @@ final class Sign_Docs_Blocks
         );
     }
 
-    private static function details(int $post_id, string $signed_at, string $hash, string $signer_name, string $signer_position, string $stamped_url, string $original_url, string $verification_url, string $summary, bool $summary_is_html, bool $is_current_document): string
+    private static function details(int $post_id, string $signed_at, string $hash, string $signer_name, string $signer_position, string $stamped_url, string $original_url, string $verification_url, string $summary, bool $summary_is_html, bool $is_current_document, string $summary_label = ''): string
     {
+        $summary_class = $summary_is_html ? 'sign-docs-document-link__anchor' : 'sign-docs-document-link__summary-button wp-element-button';
+        if ('' !== $summary_label) {
+            $summary_class = 'sign-docs-document-link__compact-control';
+        }
+
         $html = sprintf(
-            '<details class="sign-docs-document-link__details%s"><summary class="%s">%s</summary><span class="sign-docs-document-link__popover">',
+            '<details class="sign-docs-document-link__details%s"><summary class="%s"%s>%s</summary><span class="sign-docs-document-link__popover">',
             $summary_is_html ? ' sign-docs-document-link__details--title' : '',
-            $summary_is_html ? 'sign-docs-document-link__anchor' : 'sign-docs-document-link__summary-button wp-element-button',
+            $summary_class,
+            '' !== $summary_label ? ' aria-label="' . esc_attr($summary_label) . '"' : '',
             $summary_is_html ? $summary : esc_html($summary)
         );
 

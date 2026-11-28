@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Sign Docs 0.5.1\n"
+"Project-Id-Version: Sign Docs 0.5.2\n"
 "Report-Msgid-Bugs-To: https://github.com/igor-blag/sign-docs/issues\n"
-"POT-Creation-Date: 2026-09-08 10:55\n"
+"POT-Creation-Date: 2026-11-28 20:50\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,8 +16,8 @@ msgstr ""
 #: includes/class-admin.php:176
 #: includes/class-post-type.php:26
 #: includes/class-post-type.php:27
-#: assets/js/document-block.js:1036
-#: assets/js/document-block.js:1407
+#: assets/js/document-block.js:1037
+#: assets/js/document-block.js:1411
 msgid "Add document"
 msgstr ""
 
@@ -45,14 +45,14 @@ msgid "The document was saved without a signature."
 msgstr ""
 
 #: includes/class-admin.php:181
-#: assets/js/admin-upload.js:1508
+#: assets/js/admin-upload.js:1525
 msgid "The document is signed and registered."
 msgstr ""
 
 #: includes/class-admin.php:183
 #: includes/class-admin.php:917
 #: includes/class-post-type.php:30
-#: assets/js/admin-upload.js:1508
+#: assets/js/admin-upload.js:1525
 msgid "Open verification page"
 msgstr ""
 
@@ -74,13 +74,13 @@ msgstr ""
 
 #: includes/class-admin.php:387
 #: includes/class-admin.php:526
-#: assets/js/document-block.js:874
+#: assets/js/document-block.js:875
 msgid "Save and sign document"
 msgstr ""
 
 #: includes/class-admin.php:388
 #: includes/class-admin.php:527
-#: assets/js/document-block.js:875
+#: assets/js/document-block.js:876
 msgid "Save without signature"
 msgstr ""
 
@@ -90,13 +90,13 @@ msgstr ""
 
 #: includes/class-admin.php:402
 #: assets/js/admin-upload.js:316
-#: assets/js/document-block.js:1060
+#: assets/js/document-block.js:1061
 msgid "Drop PDF here"
 msgstr ""
 
 #: includes/class-admin.php:403
 #: assets/js/admin-upload.js:317
-#: assets/js/document-block.js:1061
+#: assets/js/document-block.js:1062
 msgid "or click to choose a file"
 msgstr ""
 
@@ -107,8 +107,8 @@ msgstr ""
 #: includes/class-admin.php:412
 #: includes/class-admin.php:887
 #: includes/class-title-template.php:196
-#: assets/js/document-block.js:568
-#: assets/js/document-block.js:1064
+#: assets/js/document-block.js:569
+#: assets/js/document-block.js:1065
 msgid "Category"
 msgstr ""
 
@@ -117,29 +117,29 @@ msgstr ""
 #: includes/class-taxonomies.php:28
 #: includes/class-title-template.php:24
 #: includes/class-title-template.php:197
-#: assets/js/document-block.js:569
-#: assets/js/document-block.js:1065
+#: assets/js/document-block.js:570
+#: assets/js/document-block.js:1066
 msgid "Document type"
 msgstr ""
 
 #: includes/class-admin.php:444
 #: includes/class-admin.php:889
-#: assets/js/document-block.js:1069
+#: assets/js/document-block.js:1070
 msgid "Institution"
 msgstr ""
 
 #: includes/class-admin.php:448
-#: assets/js/document-block.js:1083
+#: assets/js/document-block.js:1084
 msgid "Choose from directory"
 msgstr ""
 
 #: includes/class-admin.php:454
-#: assets/js/document-block.js:1087
+#: assets/js/document-block.js:1088
 msgid "Or enter a new short authority name"
 msgstr ""
 
 #: includes/class-admin.php:456
-#: assets/js/document-block.js:1092
+#: assets/js/document-block.js:1093
 msgid "Enter the name in the genitive case"
 msgstr ""
 
@@ -152,13 +152,13 @@ msgid "Date and number"
 msgstr ""
 
 #: includes/class-admin.php:472
-#: assets/js/document-block.js:1100
+#: assets/js/document-block.js:1101
 msgid "183-R"
 msgstr ""
 
 #: includes/class-admin.php:478
 #: includes/class-admin.php:885
-#: assets/js/document-block.js:1103
+#: assets/js/document-block.js:1104
 msgid "Title"
 msgstr ""
 
@@ -171,7 +171,7 @@ msgid "Add institution name"
 msgstr ""
 
 #: includes/class-admin.php:489
-#: assets/js/document-block.js:1115
+#: assets/js/document-block.js:1116
 msgid "Sentence case"
 msgstr ""
 
@@ -191,7 +191,7 @@ msgstr ""
 
 #: includes/class-admin.php:505
 #: includes/class-settings.php:543
-#: assets/js/document-block.js:1146
+#: assets/js/document-block.js:1147
 msgid "Preview"
 msgstr ""
 
@@ -201,7 +201,7 @@ msgstr ""
 
 #: includes/class-admin.php:508
 #: assets/js/admin-upload.js:992
-#: assets/js/document-block.js:1150
+#: assets/js/document-block.js:1151
 msgid "Pick stamp position"
 msgstr ""
 
@@ -220,7 +220,7 @@ msgstr ""
 
 #: includes/class-admin.php:531
 #: includes/class-admin.php:886
-#: assets/js/document-block.js:1175
+#: assets/js/document-block.js:1176
 msgid "Comment"
 msgstr ""
 
@@ -231,7 +231,7 @@ msgstr ""
 #: includes/class-admin.php:676
 #: includes/class-admin.php:894
 #: includes/class-verification-page.php:136
-#: assets/js/document-block.js:567
+#: assets/js/document-block.js:568
 msgid "Status"
 msgstr ""
 
@@ -243,9 +243,9 @@ msgstr ""
 #: includes/class-admin.php:1522
 #: includes/class-admin.php:1523
 #: includes/class-admin.php:1525
-#: includes/class-blocks.php:433
-#: includes/class-blocks.php:434
-#: includes/class-blocks.php:436
+#: includes/class-blocks.php:459
+#: includes/class-blocks.php:460
+#: includes/class-blocks.php:462
 #: includes/class-rest-controller.php:400
 #: includes/class-rest-controller.php:401
 #: includes/class-rest-controller.php:403
@@ -273,12 +273,12 @@ msgid "Stamp parameters"
 msgstr ""
 
 #: includes/class-admin.php:890
-#: assets/js/document-block.js:1099
+#: assets/js/document-block.js:1100
 msgid "Document date"
 msgstr ""
 
 #: includes/class-admin.php:891
-#: assets/js/document-block.js:1100
+#: assets/js/document-block.js:1101
 msgid "Document number"
 msgstr ""
 
@@ -563,43 +563,45 @@ msgstr ""
 
 #: includes/class-admin.php:1520
 #: includes/class-admin.php:1530
-#: includes/class-blocks.php:431
-#: includes/class-blocks.php:441
+#: includes/class-blocks.php:457
+#: includes/class-blocks.php:467
 #: includes/class-rest-controller.php:398
 #: includes/class-rest-controller.php:408
 #: includes/class-verification-page.php:263
 #: includes/class-verification-page.php:273
 #: assets/js/document-block.js:77
-#: assets/js/document-block.js:1024
+#: assets/js/document-block.js:1025
 msgid "Active"
 msgstr ""
 
 #: includes/class-admin.php:1521
-#: includes/class-blocks.php:432
+#: includes/class-blocks.php:458
 #: includes/class-rest-controller.php:399
 #: includes/class-verification-page.php:264
 #: assets/js/document-block.js:78
-#: assets/js/document-block.js:996
+#: assets/js/document-block.js:997
+#: assets/js/document-block.js:1238
 msgid "Unsigned"
 msgstr ""
 
 #: includes/class-admin.php:1524
-#: includes/class-blocks.php:435
+#: includes/class-blocks.php:461
 #: includes/class-rest-controller.php:402
 #: includes/class-verification-page.php:267
 #: assets/js/document-block.js:81
+#: assets/js/document-block.js:1239
 msgid "Replaced"
 msgstr ""
 
 #: includes/class-admin.php:1526
-#: includes/class-blocks.php:437
+#: includes/class-blocks.php:463
 #: includes/class-rest-controller.php:404
 #: includes/class-verification-page.php:269
 msgid "Draft"
 msgstr ""
 
 #: includes/class-admin.php:1527
-#: includes/class-blocks.php:438
+#: includes/class-blocks.php:464
 #: includes/class-rest-controller.php:405
 #: includes/class-verification-page.php:270
 #: assets/js/document-block.js:79
@@ -608,7 +610,7 @@ msgstr ""
 
 #: includes/class-admin.php:1620
 #: includes/class-rest-controller.php:225
-#: assets/js/document-block.js:947
+#: assets/js/document-block.js:948
 msgid "Choose a PDF file."
 msgstr ""
 
@@ -624,17 +626,20 @@ msgstr ""
 
 #: includes/class-admin.php:1623
 #: includes/class-document-service.php:35
-#: includes/class-document-service.php:234
+#: includes/class-document-service.php:239
 msgid "Only PDF files can be signed."
 msgstr ""
 
 #: includes/class-admin.php:1624
 #: includes/class-document-service.php:88
+#: includes/class-document-service.php:93
+#: includes/class-document-service.php:305
 msgid "Failed to save the original PDF."
 msgstr ""
 
 #: includes/class-admin.php:1625
-#: includes/class-document-service.php:276
+#: includes/class-document-service.php:250
+#: includes/class-document-service.php:313
 msgid "Failed to save the public PDF copy."
 msgstr ""
 
@@ -643,7 +648,7 @@ msgid "Signing the PDF requires browser processing. Enable JavaScript and check 
 msgstr ""
 
 #: includes/class-admin.php:1627
-#: includes/class-document-service.php:94
+#: includes/class-document-service.php:99
 msgid "Failed to calculate SHA-256 for the original PDF."
 msgstr ""
 
@@ -692,85 +697,86 @@ msgstr ""
 msgid "Original uploaded PDF file name."
 msgstr ""
 
-#: includes/class-blocks.php:273
-#: includes/class-blocks.php:397
-#: assets/js/document-block.js:1388
+#: includes/class-blocks.php:276
+#: includes/class-blocks.php:423
+#: assets/js/document-block.js:1392
 msgid "Download"
 msgstr ""
 
-#: includes/class-blocks.php:277
+#: includes/class-blocks.php:280
 msgid "This document is not currently in force. Use the verification page to check its status."
 msgstr ""
 
-#: includes/class-blocks.php:286
-#: assets/js/document-block.js:1393
+#: includes/class-blocks.php:289
+#: assets/js/document-block.js:1397
 msgid "Signature"
 msgstr ""
 
-#: includes/class-blocks.php:346
-#: assets/js/document-block.js:402
+#: includes/class-blocks.php:315
+#: includes/class-blocks.php:430
+msgid "Verify"
+msgstr ""
+
+#: includes/class-blocks.php:372
+#: assets/js/document-block.js:403
 #: assets/js/stamp-layout.js:12
 msgid "The document is signed with a simple electronic signature"
 msgstr ""
 
-#: includes/class-blocks.php:352
+#: includes/class-blocks.php:378
 msgid "Record ID:"
 msgstr ""
 
-#: includes/class-blocks.php:359
+#: includes/class-blocks.php:385
 msgid "Signature date:"
 msgstr ""
 
-#: includes/class-blocks.php:367
+#: includes/class-blocks.php:393
 msgid "Signed by"
 msgstr ""
 
-#: includes/class-blocks.php:386
+#: includes/class-blocks.php:412
 msgid "SHA-256"
 msgstr ""
 
-#: includes/class-blocks.php:400
+#: includes/class-blocks.php:426
 msgid "Original"
-msgstr ""
-
-#: includes/class-blocks.php:404
-msgid "Verify"
 msgstr ""
 
 #: includes/class-document-service.php:30
 msgid "Source PDF is not readable."
 msgstr ""
 
-#: includes/class-document-service.php:105
+#: includes/class-document-service.php:110
 msgid "Signing requires browser PDF processing. Enable JavaScript and make sure the bundled PDF libraries are available."
 msgstr ""
 
-#: includes/class-document-service.php:226
+#: includes/class-document-service.php:231
 #: includes/class-rest-controller.php:347
 msgid "Invalid signed document."
 msgstr ""
 
-#: includes/class-document-service.php:230
+#: includes/class-document-service.php:235
 msgid "Stamped PDF is not readable."
 msgstr ""
 
-#: includes/class-document-service.php:240
-msgid "This document is not waiting for a public PDF copy."
-msgstr ""
-
-#: includes/class-document-service.php:255
+#: includes/class-document-service.php:245
 msgid "Original PDF is missing."
 msgstr ""
 
-#: includes/class-document-service.php:262
+#: includes/class-document-service.php:278
+msgid "This document is not waiting for a public PDF copy."
+msgstr ""
+
+#: includes/class-document-service.php:291
 msgid "Original PDF hash does not match the stored document hash."
 msgstr ""
 
-#: includes/class-document-service.php:270
+#: includes/class-document-service.php:299
 msgid "Document verification data is incomplete."
 msgstr ""
 
-#: includes/class-document-service.php:281
+#: includes/class-document-service.php:319
 msgid "Failed to calculate SHA-256 for the public PDF copy."
 msgstr ""
 
@@ -779,7 +785,7 @@ msgid "Documents"
 msgstr ""
 
 #: includes/class-post-type.php:25
-#: assets/js/document-block.js:1317
+#: assets/js/document-block.js:1321
 msgid "Document"
 msgstr ""
 
@@ -1133,7 +1139,7 @@ msgid "Document category"
 msgstr ""
 
 #: includes/class-taxonomies.php:35
-#: assets/js/document-block.js:570
+#: assets/js/document-block.js:571
 msgid "Department"
 msgstr ""
 
@@ -1305,14 +1311,14 @@ msgid "Verification is performed against the SHA-256 of the original PDF and the
 msgstr ""
 
 #: includes/class-verification-page.php:177
-#: assets/js/document-block.js:95
-#: assets/js/document-block.js:1233
-#: assets/js/document-block.js:1376
+#: assets/js/document-block.js:96
+#: assets/js/document-block.js:1234
+#: assets/js/document-block.js:1380
 msgid "Signed document"
 msgstr ""
 
 #: includes/class-verification-page.php:179
-#: assets/js/public.js:138
+#: assets/js/public.js:152
 msgid "Loading preview…"
 msgstr ""
 
@@ -1353,7 +1359,7 @@ msgid "PDF selected"
 msgstr ""
 
 #: assets/js/admin-upload.js:322
-#: assets/js/document-block.js:1061
+#: assets/js/document-block.js:1062
 msgid "The file will be uploaded after submitting the form."
 msgstr ""
 
@@ -1390,37 +1396,37 @@ msgid "Could not run AI autofill."
 msgstr ""
 
 #: assets/js/admin-upload.js:671
-#: assets/js/document-block.js:232
+#: assets/js/document-block.js:233
 msgid "for the completed %1$s academic year"
 msgstr ""
 
 #: assets/js/admin-upload.js:675
-#: assets/js/document-block.js:236
+#: assets/js/document-block.js:237
 msgid "for the %1$s academic year"
 msgstr ""
 
 #: assets/js/admin-upload.js:679
-#: assets/js/document-block.js:240
+#: assets/js/document-block.js:241
 msgid "for the completed year %1$s"
 msgstr ""
 
 #: assets/js/admin-upload.js:683
-#: assets/js/document-block.js:244
+#: assets/js/document-block.js:245
 msgid "for the year %1$s"
 msgstr ""
 
 #: assets/js/admin-upload.js:688
-#: assets/js/document-block.js:249
+#: assets/js/document-block.js:250
 msgid "Academic"
 msgstr ""
 
 #: assets/js/admin-upload.js:696
-#: assets/js/document-block.js:257
+#: assets/js/document-block.js:258
 msgid "Calendar"
 msgstr ""
 
 #: assets/js/admin-upload.js:992
-#: assets/js/document-block.js:1150
+#: assets/js/document-block.js:1151
 msgid "Cancel picking"
 msgstr ""
 
@@ -1433,7 +1439,7 @@ msgid "Move the rectangle to the desired place and click."
 msgstr ""
 
 #: assets/js/admin-upload.js:1075
-#: assets/js/document-block.js:136
+#: assets/js/document-block.js:137
 msgid "Request failed."
 msgstr ""
 
@@ -1449,24 +1455,24 @@ msgstr ""
 msgid "SHA-256 of the original PDF: %1$s  Verify: %2$s"
 msgstr ""
 
-#: assets/js/admin-upload.js:1438
+#: assets/js/admin-upload.js:1446
 msgid "Local JS libraries or the Golos Text font are not loaded. Check assets/vendor."
 msgstr ""
 
-#: assets/js/admin-upload.js:1450
+#: assets/js/admin-upload.js:1500
 msgid "Uploading the original PDF and calculating the server SHA-256..."
 msgstr ""
 
-#: assets/js/admin-upload.js:1493
+#: assets/js/admin-upload.js:1508
 msgid "Embedding Golos Text, adding the stamp and QR code..."
 msgstr ""
 
-#: assets/js/admin-upload.js:1497
+#: assets/js/admin-upload.js:1513
 msgid "Saving the public PDF copy with the stamp..."
 msgstr ""
 
-#: assets/js/admin-upload.js:1516
-#: assets/js/document-block.js:1029
+#: assets/js/admin-upload.js:1530
+#: assets/js/document-block.js:1030
 msgid "Could not sign the document."
 msgstr ""
 
@@ -1490,252 +1496,256 @@ msgstr ""
 msgid "Card"
 msgstr ""
 
-#: assets/js/document-block.js:145
+#: assets/js/document-block.js:88
+msgid "Compact row"
+msgstr ""
+
+#: assets/js/document-block.js:146
 msgid "Could not load a local asset."
 msgstr ""
 
-#: assets/js/document-block.js:403
+#: assets/js/document-block.js:404
 msgid "%1$s (MSK)  |  ID: %2$s  |  SHA-256: %3$s"
 msgstr ""
 
-#: assets/js/document-block.js:538
+#: assets/js/document-block.js:539
 msgid "Could not load documents."
 msgstr ""
 
-#: assets/js/document-block.js:559
+#: assets/js/document-block.js:560
 msgid "Select signed document"
 msgstr ""
 
-#: assets/js/document-block.js:566
+#: assets/js/document-block.js:567
 msgid "Search"
 msgstr ""
 
-#: assets/js/document-block.js:568
+#: assets/js/document-block.js:569
 msgid "Any category"
 msgstr ""
 
-#: assets/js/document-block.js:569
+#: assets/js/document-block.js:570
 msgid "Any type"
 msgstr ""
 
-#: assets/js/document-block.js:570
+#: assets/js/document-block.js:571
 msgid "Any department"
 msgstr ""
 
-#: assets/js/document-block.js:574
+#: assets/js/document-block.js:575
 msgid "No documents found."
 msgstr ""
 
-#: assets/js/document-block.js:595
+#: assets/js/document-block.js:596
 msgid "Previous"
 msgstr ""
 
-#: assets/js/document-block.js:597
+#: assets/js/document-block.js:598
 msgid "Next"
 msgstr ""
 
-#: assets/js/document-block.js:873
+#: assets/js/document-block.js:874
 msgid "Cancel"
 msgstr ""
 
-#: assets/js/document-block.js:874
+#: assets/js/document-block.js:875
 msgid "Signing..."
 msgstr ""
 
-#: assets/js/document-block.js:875
+#: assets/js/document-block.js:876
 msgid "Saving..."
 msgstr ""
 
-#: assets/js/document-block.js:924
+#: assets/js/document-block.js:925
 msgid "Selected PDF preview"
 msgstr ""
 
-#: assets/js/document-block.js:938
+#: assets/js/document-block.js:939
 msgid "Choose a PDF to preview the first page."
 msgstr ""
 
-#: assets/js/document-block.js:952
+#: assets/js/document-block.js:953
 msgid "Local PDF libraries or fonts are missing."
 msgstr ""
 
-#: assets/js/document-block.js:960
+#: assets/js/document-block.js:961
 msgid "Saving original PDF and calculating server SHA-256..."
 msgstr ""
 
-#: assets/js/document-block.js:1006
+#: assets/js/document-block.js:1007
 msgid "Adding stamp and QR code..."
 msgstr ""
 
-#: assets/js/document-block.js:1013
+#: assets/js/document-block.js:1014
 msgid "Saving public PDF copy..."
 msgstr ""
 
-#: assets/js/document-block.js:1036
-#: assets/js/document-block.js:1307
-#: assets/js/document-block.js:1318
+#: assets/js/document-block.js:1037
+#: assets/js/document-block.js:1311
+#: assets/js/document-block.js:1322
 msgid "Replace document"
 msgstr ""
 
-#: assets/js/document-block.js:1042
+#: assets/js/document-block.js:1043
 msgid "The new document will mark the selected document as replaced after signing completes."
 msgstr ""
 
-#: assets/js/document-block.js:1064
+#: assets/js/document-block.js:1065
 msgid "Choose category"
 msgstr ""
 
-#: assets/js/document-block.js:1065
+#: assets/js/document-block.js:1066
 msgid "Choose type"
 msgstr ""
 
-#: assets/js/document-block.js:1074
+#: assets/js/document-block.js:1075
 msgid "Auto-filled from settings"
 msgstr ""
 
-#: assets/js/document-block.js:1081
+#: assets/js/document-block.js:1082
 msgid "Institution directory"
 msgstr ""
 
-#: assets/js/document-block.js:1112
+#: assets/js/document-block.js:1113
 msgid "+ Add institution to title"
 msgstr ""
 
-#: assets/js/document-block.js:1119
+#: assets/js/document-block.js:1120
 msgid "Year / Period"
 msgstr ""
 
-#: assets/js/document-block.js:1151
+#: assets/js/document-block.js:1152
 msgid "Reset"
 msgstr ""
 
-#: assets/js/document-block.js:1165
+#: assets/js/document-block.js:1166
 msgid "Signing parameters"
 msgstr ""
 
-#: assets/js/document-block.js:1168
+#: assets/js/document-block.js:1169
 msgid "First page size:"
 msgstr ""
 
-#: assets/js/document-block.js:1169
+#: assets/js/document-block.js:1170
 msgid "Manual stamp position is selected."
 msgstr ""
 
-#: assets/js/document-block.js:1169
+#: assets/js/document-block.js:1170
 msgid "Default stamp corner from settings is used."
 msgstr ""
 
-#: assets/js/document-block.js:1180
+#: assets/js/document-block.js:1181
 msgid "Internal admin note. Not shown on the verification page or in the document block."
 msgstr ""
 
-#: assets/js/document-block.js:1190
-#: assets/js/document-block.js:1402
+#: assets/js/document-block.js:1191
+#: assets/js/document-block.js:1406
 msgid "Sign Docs – Document"
 msgstr ""
 
-#: assets/js/document-block.js:1194
+#: assets/js/document-block.js:1195
 msgid "sign"
 msgstr ""
 
-#: assets/js/document-block.js:1195
+#: assets/js/document-block.js:1196
 msgid "document"
 msgstr ""
 
-#: assets/js/document-block.js:1196
+#: assets/js/document-block.js:1197
 msgid "PDF"
 msgstr ""
 
-#: assets/js/document-block.js:1197
+#: assets/js/document-block.js:1198
 msgid "signed document"
 msgstr ""
 
-#: assets/js/document-block.js:1262
+#: assets/js/document-block.js:1266
 msgid "Could not load selected document."
 msgstr ""
 
-#: assets/js/document-block.js:1308
-#: assets/js/document-block.js:1319
+#: assets/js/document-block.js:1312
+#: assets/js/document-block.js:1323
 msgid "Upload replacement PDF"
 msgstr ""
 
-#: assets/js/document-block.js:1309
-#: assets/js/document-block.js:1320
+#: assets/js/document-block.js:1313
+#: assets/js/document-block.js:1324
 msgid "Remove document"
 msgstr ""
 
-#: assets/js/document-block.js:1324
+#: assets/js/document-block.js:1328
 msgid "Display"
 msgstr ""
 
-#: assets/js/document-block.js:1326
+#: assets/js/document-block.js:1330
 msgid "Style"
 msgstr ""
 
-#: assets/js/document-block.js:1333
+#: assets/js/document-block.js:1337
 msgid "Show status, date and version"
 msgstr ""
 
-#: assets/js/document-block.js:1338
+#: assets/js/document-block.js:1342
 msgid "Show download button"
 msgstr ""
 
-#: assets/js/document-block.js:1343
+#: assets/js/document-block.js:1347
 msgid "Show signature details button"
 msgstr ""
 
-#: assets/js/document-block.js:1348
+#: assets/js/document-block.js:1352
 msgid "Embed stamped PDF"
 msgstr ""
 
-#: assets/js/document-block.js:1353
+#: assets/js/document-block.js:1357
 msgid "Open verification page in a new tab"
 msgstr ""
 
-#: assets/js/document-block.js:1357
+#: assets/js/document-block.js:1361
 msgid "Use document title"
 msgstr ""
 
-#: assets/js/document-block.js:1398
+#: assets/js/document-block.js:1402
 msgid "Stamped PDF"
 msgstr ""
 
-#: assets/js/document-block.js:1402
+#: assets/js/document-block.js:1406
 msgid "Add a signed document or choose an existing Sign Docs record."
 msgstr ""
 
-#: assets/js/document-block.js:1408
+#: assets/js/document-block.js:1412
 msgid "Choose uploaded"
 msgstr ""
 
-#: assets/js/public.js:75
+#: assets/js/public.js:89
 msgid "SHA-256 calculation is not available in this browser."
 msgstr ""
 
-#: assets/js/public.js:79
+#: assets/js/public.js:93
 msgid "Calculating SHA-256 of the selected file..."
 msgstr ""
 
-#: assets/js/public.js:87
+#: assets/js/public.js:101
 msgid "The file matches the control original copy."
 msgstr ""
 
-#: assets/js/public.js:92
+#: assets/js/public.js:106
 msgid "The file matches the public PDF copy with the stamp."
 msgstr ""
 
-#: assets/js/public.js:96
+#: assets/js/public.js:110
 msgid "The file does not match the control original copy or the public stamped copy."
 msgstr ""
 
-#: assets/js/public.js:98
+#: assets/js/public.js:112
 msgid "Could not calculate the SHA-256 of the selected file."
 msgstr ""
 
-#: assets/js/public.js:174
+#: assets/js/public.js:188
 msgid "Showing the first %1$d of %2$d pages."
 msgstr ""
 
-#: assets/js/public.js:178
+#: assets/js/public.js:192
 msgid "Could not display the document preview."
 msgstr ""
 

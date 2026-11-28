@@ -348,6 +348,7 @@ return array(
         "Text link" => "Текстовая ссылка",
         "Button" => "Кнопка",
         "Card" => "Карточка",
+        "Compact row" => "Компактная строка",
         "Could not load a local asset." => "Не удалось загрузить локальный ресурс.",
         "%1\$s (MSK)  |  ID: %2\$s  |  SHA-256: %3\$s" => "%1\$s (МСК)  |  ID: %2\$s  |  SHA-256: %3\$s",
         "Could not load documents." => "Не удалось загрузить документы.",

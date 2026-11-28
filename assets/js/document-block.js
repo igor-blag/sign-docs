@@ -84,7 +84,8 @@
     const displayModeOptions = [
         { label: __('Text link', 'sign-docs'), value: 'link' },
         { label: __('Button', 'sign-docs'), value: 'button' },
-        { label: __('Card', 'sign-docs'), value: 'card' }
+        { label: __('Card', 'sign-docs'), value: 'card' },
+        { label: __('Compact row', 'sign-docs'), value: 'compact' }
     ];
 
     function text(value) {
@@ -1233,6 +1234,9 @@
             const linkText = text(attributes.linkText) || selectedTitle || __('Signed document', 'sign-docs');
             const hasDocument = Number(attributes.postId || 0) > 0;
             const metaText = [attributes.statusLabel || '', attributes.signedAt || '', attributes.documentVersion ? 'v' + attributes.documentVersion : ''].filter(Boolean).join(' · ');
+            const compact = attributes.displayMode === 'compact';
+            const signatureVisible = attributes.showSignatureButton !== false && (!compact || attributes.statusLabel !== __('Unsigned', 'sign-docs'));
+            const previewMeta = attributes.showMeta ? metaText : (compact && attributes.statusLabel === __('Replaced', 'sign-docs') ? attributes.statusLabel : '');
 
             useEffect(function () {
                 if (!hasDocument || selectedTitle) {
@@ -1334,7 +1338,7 @@
                                 checked: !!attributes.showMeta,
                                 onChange: function (value) { setAttributes({ showMeta: value }); }
                             }),
-                            el(components.ToggleControl, {
+                            !compact && el(components.ToggleControl, {
                                 label: __('Show download button', 'sign-docs'),
                                 checked: !!attributes.showDownloadButton,
                                 onChange: function (value) { setAttributes({ showDownloadButton: value }); }
@@ -1344,7 +1348,7 @@
                                 checked: attributes.showSignatureButton !== false,
                                 onChange: function (value) { setAttributes({ showSignatureButton: value }); }
                             }),
-                            el(components.ToggleControl, {
+                            !compact && el(components.ToggleControl, {
                                 label: __('Embed stamped PDF', 'sign-docs'),
                                 checked: !!attributes.showEmbeddedPdf,
                                 onChange: function (value) { setAttributes({ showEmbeddedPdf: value }); }
@@ -1360,9 +1364,9 @@
                     selectedError ? el(components.Notice, { status: 'error', isDismissible: false }, selectedError) : null,
                     loadingSelected ? el(components.Spinner, null) : null,
                     el(
-                        'p',
+                        compact ? 'div' : 'p',
                         { className: 'sign-docs-document-link sign-docs-document-link--' + (attributes.displayMode || 'link') },
-                        el('span', { className: 'sign-docs-document-link__row', style: { alignItems: 'center', display: 'inline-flex', flexWrap: 'wrap', gap: '10px', margin: 0 } },
+                        el('span', compact ? { className: 'sign-docs-document-link__compact-preview' } : { className: 'sign-docs-document-link__row', style: { alignItems: 'center', display: 'inline-flex', flexWrap: 'wrap', gap: '10px', margin: 0 } },
                             el('span', { className: 'sign-docs-document-link__anchor' },
                                 null,
                                 el(
@@ -1376,26 +1380,26 @@
                                         placeholder: selectedTitle || __('Signed document', 'sign-docs'),
                                         onChange: function (value) { setAttributes({ linkText: value }); }
                                     }),
-                                    attributes.showMeta && metaText ? el('span', { className: 'sign-docs-document-link__meta' }, metaText) : null
+                                    previewMeta ? el('span', { className: 'sign-docs-document-link__meta' }, previewMeta) : null
                                 )
                             ),
                             function () {
                                 var buttons = [];
-                                if (!!attributes.showDownloadButton && attributes.stampedFileUrl) {
+                                if (!compact && attributes.showDownloadButton && attributes.stampedFileUrl) {
                                     buttons.push(el('span', {
                                         className: 'sign-docs-document-link__download wp-element-button',
                                         style: { marginRight: '8px', display: 'inline-flex' }
                                     }, __('Download', 'sign-docs')));
                                 }
-                                if (attributes.showSignatureButton !== false) {
+                                if (signatureVisible) {
                                     buttons.push(el('span', {
-                                        className: 'sign-docs-document-link__summary-button wp-element-button'
+                                        className: compact ? 'sign-docs-document-link__compact-control' : 'sign-docs-document-link__summary-button wp-element-button'
                                     }, __('Signature', 'sign-docs')));
                                 }
                                 return buttons;
                             }()
                         ),
-                        attributes.showEmbeddedPdf && attributes.stampedFileUrl ? el('div', { className: 'sign-docs-document-link__embed' }, el('iframe', { title: selectedTitle || __('Stamped PDF', 'sign-docs'), src: attributes.stampedFileUrl })) : null
+                        !compact && attributes.showEmbeddedPdf && attributes.stampedFileUrl ? el('div', { className: 'sign-docs-document-link__embed' }, el('iframe', { title: selectedTitle || __('Stamped PDF', 'sign-docs'), src: attributes.stampedFileUrl })) : null
                     )
                 ) : el(
                     components.Placeholder,

@@ -1007,6 +1007,9 @@ msgstr "Кнопка"
 msgid "Card"
 msgstr "Карточка"
 
+msgid "Compact row"
+msgstr "Компактная строка"
+
 msgid "Could not load a local asset."
 msgstr "Не удалось загрузить локальный ресурс."
 
