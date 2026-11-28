@@ -355,16 +355,21 @@ final class Sign_Docs_Blocks
     private static function details(int $post_id, string $signed_at, string $hash, string $signer_name, string $signer_position, string $stamped_url, string $original_url, string $verification_url, string $summary, bool $summary_is_html, bool $is_current_document, string $summary_label = ''): string
     {
         $summary_class = $summary_is_html ? 'sign-docs-document-link__anchor' : 'sign-docs-document-link__summary-button wp-element-button';
-        if ('' !== $summary_label) {
+        $compact = '' !== $summary_label;
+        $panel_id = '';
+        if ($compact) {
             $summary_class = 'sign-docs-document-link__compact-control';
+            $panel_id = wp_unique_id('sign-docs-signature-');
         }
 
         $html = sprintf(
-            '<details class="sign-docs-document-link__details%s"><summary class="%s"%s>%s</summary><span class="sign-docs-document-link__popover">',
+            '<details class="sign-docs-document-link__details%s"><summary class="%s"%s>%s</summary>%s<span class="sign-docs-document-link__popover"%s>',
             $summary_is_html ? ' sign-docs-document-link__details--title' : '',
             $summary_class,
-            '' !== $summary_label ? ' aria-label="' . esc_attr($summary_label) . '"' : '',
-            $summary_is_html ? $summary : esc_html($summary)
+            $compact ? ' aria-label="' . esc_attr($summary_label) . '" aria-controls="' . esc_attr($panel_id) . '"' : '',
+            $summary_is_html ? $summary : esc_html($summary),
+            $compact ? '</details>' : '',
+            $compact ? ' id="' . esc_attr($panel_id) . '"' : ''
         );
 
         $html .= sprintf(
@@ -428,7 +433,7 @@ final class Sign_Docs_Blocks
             $html .= '</span>';
         }
         $html .= sprintf('<a href="%s">%s</a>', esc_url($verification_url), esc_html__('Verify', 'sign-docs'));
-        $html .= '</span></span></details>';
+        $html .= '</span></span>' . ($compact ? '' : '</details>');
 
         return $html;
     }

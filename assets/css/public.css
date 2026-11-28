@@ -483,6 +483,8 @@
     --sign-docs-compact-min-height: 2.875rem;
     --sign-docs-compact-rule: var(--wp--preset--color--accent-6, #c3c4c7);
     border-block-end: 1px solid var(--sign-docs-compact-rule);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
     margin: 0;
 }
 
@@ -497,8 +499,15 @@
     padding: .55rem var(--sign-docs-compact-inset);
 }
 
+.sign-docs-document-link__compact-title,
+.sign-docs-document-link__compact-preview {
+    grid-column: 1 / -1;
+}
+
 .sign-docs-document-link__compact-title--with-signature {
-    padding-inline-end: calc(var(--sign-docs-compact-control-width) + .5rem);
+    grid-column: 1;
+    grid-row: 1;
+    padding-inline-end: .5rem;
 }
 
 .sign-docs-document-link__compact-title .sign-docs-document-link__anchor--open {
@@ -538,14 +547,14 @@
 
 .sign-docs-document-link--compact > .sign-docs-document-link__details {
     display: block;
+    grid-column: 2;
+    grid-row: 1;
     position: static;
 }
 
 .sign-docs-document-link--compact summary.sign-docs-document-link__compact-control {
-    block-size: var(--sign-docs-row-height, var(--sign-docs-compact-min-height));
-    inset-block-start: 0;
-    inset-inline-end: 0;
-    position: absolute;
+    block-size: 100%;
+    min-block-size: var(--sign-docs-compact-min-height);
 }
 
 .sign-docs-document-link__compact-control:focus-visible {
@@ -567,11 +576,16 @@
     border-radius: 0;
     box-shadow: none;
     color: inherit;
+    grid-column: 1 / -1;
     max-width: none;
     min-width: 0;
     position: static;
     transform: none;
     width: auto;
+}
+
+.sign-docs-document-link--compact > details[open] + .sign-docs-document-link__popover {
+    display: grid;
 }
 
 .sign-docs-document-link__compact-preview {

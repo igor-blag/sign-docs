@@ -35,18 +35,6 @@
         });
     });
 
-    if ('ResizeObserver' in window) {
-        const rowObserver = new ResizeObserver(function (entries) {
-            for (const { target } of entries) {
-                target.parentElement.style.setProperty('--sign-docs-row-height', `${target.getBoundingClientRect().height}px`);
-            }
-        });
-
-        document.querySelectorAll('.sign-docs-document-link__compact-title--with-signature').forEach(function (title) {
-            rowObserver.observe(title, { box: 'border-box' });
-        });
-    }
-
     function bytesToHex(buffer) {
         return Array.prototype.map.call(new Uint8Array(buffer), function (byte) {
             return byte.toString(16).padStart(2, '0');
